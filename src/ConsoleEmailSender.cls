@@ -17,6 +17,7 @@ public class ConsoleEmailSender {
         Messaging.EmailFileAttachment attachment = new Messaging.EmailFileAttachment();
         attachment.setFileName('sample.txt');
         attachment.setBody(Blob.valueOf(fileContent));
+        attachment.setContentType('text/plain');             //Important Line
 
         mail.setFileAttachments(new Messaging.EmailFileAttachment[] { attachment });
 
